@@ -1,0 +1,4 @@
+project_id = "bzwapormsquajhotbijr"
+
+[functions.import-travel-data]
+verify_jwt = false
